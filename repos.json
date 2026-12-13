@@ -1,19 +1,85 @@
 {
   "repos": [
     {
+      "name": "SuDongpo",
+      "full_name": "MrWengKB/SuDongpo",
+      "description": "苏轼（苏东坡，1037–1101）作品全集与年表网站",
+      "topics": [
+        "chinese",
+        "history",
+        "literature"
+      ],
+      "language": "Python",
+      "updated_at": "2026-12-13T10:37:38Z",
+      "pushed_at": "2026-12-13T17:15:54Z",
+      "stargazers_count": 0,
+      "html_url": "https://github.com/MrWengKB/SuDongpo",
+      "has_pages": true,
+      "default_branch": "main"
+    },
+    {
+      "name": "historical-basemaps-Chinese",
+      "full_name": "MrWengKB/historical-basemaps-Chinese",
+      "description": "Chinese translations to aourednik/historical-basemaps; keeping English original",
+      "topics": [],
+      "language": "JavaScript",
+      "updated_at": "2026-12-13T09:38:34Z",
+      "pushed_at": "2026-12-13T10:08:06Z",
+      "stargazers_count": 0,
+      "html_url": "https://github.com/MrWengKB/historical-basemaps-Chinese",
+      "has_pages": true,
+      "default_branch": "master"
+    },
+    {
+      "name": "WorldChronicles",
+      "full_name": "MrWengKB/WorldChronicles",
+      "description": "一张表，横看世界各地，竖看万年历史。 One table: the world across, history down.",
+      "topics": [
+        "chinese",
+        "english",
+        "history",
+        "tool"
+      ],
+      "language": "Python",
+      "updated_at": "2026-12-13T07:08:45Z",
+      "pushed_at": "2026-12-13T10:24:01Z",
+      "stargazers_count": 0,
+      "html_url": "https://github.com/MrWengKB/WorldChronicles",
+      "has_pages": true,
+      "default_branch": "main"
+    },
+    {
       "name": "Humanitas",
       "full_name": "MrWengKB/Humanitas",
       "description": "Guide a single people from a band of a few dozen hunter-gatherers to a civilization that builds artificial intelligence. 引领一个民族，从几十人的狩猎采集部落，发展成能够创造人工智能的现代文明。",
       "topics": [
         "chinese",
         "english",
-        "game"
+        "game",
+        "history"
       ],
       "language": "JavaScript",
-      "updated_at": "2026-11-28T18:55:02Z",
+      "updated_at": "2026-12-13T07:06:42Z",
       "pushed_at": "2026-11-30T06:39:15Z",
       "stargazers_count": 0,
       "html_url": "https://github.com/MrWengKB/Humanitas",
+      "has_pages": true,
+      "default_branch": "main"
+    },
+    {
+      "name": "HanziMatch",
+      "full_name": "MrWengKB/HanziMatch",
+      "description": "汉字拼音配对游戏 (Chinese) Match a character with its hanyu pinyin.",
+      "topics": [
+        "assessment",
+        "chinese",
+        "game"
+      ],
+      "language": "JavaScript",
+      "updated_at": "2026-12-13T04:24:55Z",
+      "pushed_at": "2026-11-28T06:32:26Z",
+      "stargazers_count": 1,
+      "html_url": "https://github.com/MrWengKB/HanziMatch",
       "has_pages": true,
       "default_branch": "main"
     },
@@ -24,7 +90,7 @@
       "topics": [],
       "language": "JavaScript",
       "updated_at": "2026-11-28T06:41:05Z",
-      "pushed_at": "2026-11-29T13:10:51Z",
+      "pushed_at": "2026-12-13T07:16:06Z",
       "stargazers_count": 0,
       "html_url": "https://github.com/MrWengKB/FeatureReq",
       "has_pages": true,
@@ -57,23 +123,6 @@
       "pushed_at": "2026-11-28T08:30:02Z",
       "stargazers_count": 0,
       "html_url": "https://github.com/MrWengKB/OracleMatch",
-      "has_pages": true,
-      "default_branch": "main"
-    },
-    {
-      "name": "HanziMatch",
-      "full_name": "MrWengKB/HanziMatch",
-      "description": "汉字拼音配对游戏 (Chinese) Match a character with its hanyu pinyin.",
-      "topics": [
-        "assessment",
-        "chinese",
-        "game"
-      ],
-      "language": "JavaScript",
-      "updated_at": "2026-11-26T07:03:10Z",
-      "pushed_at": "2026-11-28T06:32:26Z",
-      "stargazers_count": 0,
-      "html_url": "https://github.com/MrWengKB/HanziMatch",
       "has_pages": true,
       "default_branch": "main"
     },
@@ -462,7 +511,7 @@
       "topics": [],
       "language": "JavaScript",
       "updated_at": "2026-11-16T10:30:09Z",
-      "pushed_at": "2026-12-12T11:09:04Z",
+      "pushed_at": "2026-12-13T08:02:10Z",
       "stargazers_count": 0,
       "html_url": "https://github.com/MrWengKB/mrwengkb.github.io",
       "has_pages": true,
