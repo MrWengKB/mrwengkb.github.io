@@ -17,8 +17,10 @@ const CATEGORIES = [
   { topic: "tool", label: { zh: "工具", en: "Tools" } },
   { topic: "assessment", label: { zh: "评估", en: "Assessments" } },
   { topic: "history", label: { zh: "历史", en: "History" } },
+  { topic: "literature", label: { zh: "文学", en: "Literature" } },
   { topic: "chinese", label: { zh: "中文", en: "Chinese" } },
   { topic: "english", label: { zh: "英文", en: "English" } },
+  { topic: "japanese", label: { zh: "日语", en: "Japanese" } },
   { topic: "multilingual", label: { zh: "多语", en: "Multilingual" } },
 ];
 
