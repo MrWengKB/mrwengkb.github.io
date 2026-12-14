@@ -1,6 +1,19 @@
 {
   "repos": [
     {
+      "name": "YangWenli",
+      "full_name": "MrWengKB/YangWenli",
+      "description": "杨威利语录，中日对照",
+      "topics": [],
+      "language": null,
+      "updated_at": "2026-12-14T07:54:52Z",
+      "pushed_at": "2026-12-14T07:57:01Z",
+      "stargazers_count": 0,
+      "html_url": "https://github.com/MrWengKB/YangWenli",
+      "has_pages": true,
+      "default_branch": "main"
+    },
+    {
       "name": "SuDongpo",
       "full_name": "MrWengKB/SuDongpo",
       "description": "苏轼（苏东坡，1037–1101）作品全集与年表网站",
@@ -11,7 +24,7 @@
       ],
       "language": "Python",
       "updated_at": "2026-12-13T10:37:38Z",
-      "pushed_at": "2026-12-13T17:15:54Z",
+      "pushed_at": "2026-12-14T07:44:21Z",
       "stargazers_count": 0,
       "html_url": "https://github.com/MrWengKB/SuDongpo",
       "has_pages": true,
@@ -511,7 +524,7 @@
       "topics": [],
       "language": "JavaScript",
       "updated_at": "2026-11-16T10:30:09Z",
-      "pushed_at": "2026-12-13T08:02:10Z",
+      "pushed_at": "2026-12-13T17:47:31Z",
       "stargazers_count": 0,
       "html_url": "https://github.com/MrWengKB/mrwengkb.github.io",
       "has_pages": true,
