@@ -1,32 +1,69 @@
 {
   "repos": [
     {
-      "name": "YangWenli",
-      "full_name": "MrWengKB/YangWenli",
-      "description": "杨威利语录，中日对照",
-      "topics": [],
-      "language": null,
-      "updated_at": "2026-12-14T07:54:52Z",
-      "pushed_at": "2026-12-14T07:57:01Z",
+      "name": "ThreeKingdoms",
+      "full_name": "MrWengKB/ThreeKingdoms",
+      "description": "將陳壽《三國志》編年的工程。緩慢推進中。",
+      "topics": [
+        "chinese",
+        "history"
+      ],
+      "language": "HTML",
+      "updated_at": "2026-12-15T00:16:42Z",
+      "pushed_at": "2026-12-15T04:11:38Z",
       "stargazers_count": 0,
-      "html_url": "https://github.com/MrWengKB/YangWenli",
+      "html_url": "https://github.com/MrWengKB/ThreeKingdoms",
       "has_pages": true,
       "default_branch": "main"
     },
     {
       "name": "SuDongpo",
       "full_name": "MrWengKB/SuDongpo",
-      "description": "苏轼（苏东坡，1037–1101）作品全集与年表网站",
+      "description": "蘇軾（蘇東坡，1037–1101）作品全集與年表網站。",
       "topics": [
         "chinese",
         "history",
         "literature"
       ],
       "language": "Python",
-      "updated_at": "2026-12-13T10:37:38Z",
+      "updated_at": "2026-12-14T15:22:32Z",
       "pushed_at": "2026-12-14T07:44:21Z",
       "stargazers_count": 0,
       "html_url": "https://github.com/MrWengKB/SuDongpo",
+      "has_pages": true,
+      "default_branch": "main"
+    },
+    {
+      "name": "RedChamber",
+      "full_name": "MrWengKB/RedChamber",
+      "description": "脂硯齋重評石頭記",
+      "topics": [
+        "chinese",
+        "literature"
+      ],
+      "language": "HTML",
+      "updated_at": "2026-12-14T15:21:22Z",
+      "pushed_at": "2026-12-14T16:59:57Z",
+      "stargazers_count": 0,
+      "html_url": "https://github.com/MrWengKB/RedChamber",
+      "has_pages": true,
+      "default_branch": "main"
+    },
+    {
+      "name": "YangWenli",
+      "full_name": "MrWengKB/YangWenli",
+      "description": "杨威利语录，中日对照。Yang Wenli's quotes in English.",
+      "topics": [
+        "chinese",
+        "english",
+        "japanese",
+        "literature"
+      ],
+      "language": "HTML",
+      "updated_at": "2026-12-14T13:29:25Z",
+      "pushed_at": "2026-12-14T14:26:26Z",
+      "stargazers_count": 0,
+      "html_url": "https://github.com/MrWengKB/YangWenli",
       "has_pages": true,
       "default_branch": "main"
     },
@@ -524,7 +561,7 @@
       "topics": [],
       "language": "JavaScript",
       "updated_at": "2026-11-16T10:30:09Z",
-      "pushed_at": "2026-12-13T17:47:31Z",
+      "pushed_at": "2026-12-14T13:31:17Z",
       "stargazers_count": 0,
       "html_url": "https://github.com/MrWengKB/mrwengkb.github.io",
       "has_pages": true,
