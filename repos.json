@@ -1,16 +1,33 @@
 {
   "repos": [
     {
+      "name": "LuXun",
+      "full_name": "MrWengKB/LuXun",
+      "description": "寒星闇故園：魯迅全集與年表",
+      "topics": [
+        "chinese",
+        "history",
+        "literature"
+      ],
+      "language": "HTML",
+      "updated_at": "2026-12-16T01:06:46Z",
+      "pushed_at": "2026-12-16T01:12:58Z",
+      "stargazers_count": 0,
+      "html_url": "https://github.com/MrWengKB/LuXun",
+      "has_pages": true,
+      "default_branch": "main"
+    },
+    {
       "name": "ThreeKingdoms",
       "full_name": "MrWengKB/ThreeKingdoms",
-      "description": "將陳壽《三國志》編年的工程。緩慢推進中。",
+      "description": "把陳壽《三國志》正文逐句標注公元年份，按年重排成網站；每年附《資治通鑑》同年原文，裴松之注以彈窗顯示。",
       "topics": [
         "chinese",
         "history"
       ],
       "language": "HTML",
-      "updated_at": "2026-12-15T00:16:42Z",
-      "pushed_at": "2026-12-15T04:11:38Z",
+      "updated_at": "2026-12-15T23:11:35Z",
+      "pushed_at": "2026-12-15T17:10:06Z",
       "stargazers_count": 0,
       "html_url": "https://github.com/MrWengKB/ThreeKingdoms",
       "has_pages": true,
@@ -43,7 +60,7 @@
       ],
       "language": "HTML",
       "updated_at": "2026-12-14T15:21:22Z",
-      "pushed_at": "2026-12-14T16:59:57Z",
+      "pushed_at": "2026-12-15T09:16:11Z",
       "stargazers_count": 0,
       "html_url": "https://github.com/MrWengKB/RedChamber",
       "has_pages": true,
@@ -561,7 +578,7 @@
       "topics": [],
       "language": "JavaScript",
       "updated_at": "2026-11-16T10:30:09Z",
-      "pushed_at": "2026-12-14T13:31:17Z",
+      "pushed_at": "2026-12-15T05:12:02Z",
       "stargazers_count": 0,
       "html_url": "https://github.com/MrWengKB/mrwengkb.github.io",
       "has_pages": true,
