@@ -21,9 +21,9 @@
     a{color:#2f6b52}
   </style>
   <!--
-    Project links are case-sensitive on GitHub Pages (/HanziBattle/ works, /hanzibattle/ does not).
-    This page fixes the case of the project name and forwards, so short links like
-    i.mrwengkb.com/hanzibattle or mrwengkb.com/hanzibattle still open the right project.
+    Projects now live on their own subdomains (hanzibattle.mrwengkb.com).
+    This page forwards old path-style links like mrwengkb.com/HanziBattle/rest
+    to https://hanzibattle.mrwengkb.com/rest, keeping the query and hash.
   -->
   <script>
     (function () {
@@ -34,11 +34,9 @@
       function go(names) {
         var lower = first.toLowerCase();
         for (var i = 0; i < names.length; i++) {
-          if (names[i].toLowerCase() === lower && names[i] !== first) {
-            parts[1] = names[i];
-            var path = parts.join('/');
-            if (parts.length === 2) path += '/';           // /hanzibattle -> /HanziBattle/
-            location.replace(path + location.search + location.hash);
+          if (names[i].toLowerCase() === lower) {
+            var rest = parts.slice(2).join('/');           // /HanziBattle/a/b -> a/b
+            location.replace('https://' + lower + '.mrwengkb.com/' + rest + location.search + location.hash);
             return true;
           }
         }
@@ -64,7 +62,7 @@
 <body>
   <div id="notfound">
     <h1>Page not found · 找不到这个页面</h1>
-    <p>See all projects at <a href="/">mrwengkb.github.io</a> · 查看所有项目</p>
+    <p>See all projects at <a href="https://mrwengkb.com/">mrwengkb.com</a> · 查看所有项目</p>
   </div>
 </body>
 </html>

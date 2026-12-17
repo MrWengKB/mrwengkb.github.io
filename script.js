@@ -472,7 +472,7 @@ function renderList(allRepos) {
 
   repos.forEach((repo) => {
     const isApp = !repo.has_pages;
-    const pageUrl = `https://${GITHUB_USERNAME}.github.io/${repo.name}/`;
+    const pageUrl = `https://${repo.name.toLowerCase()}.mrwengkb.com/`;
     const release = repo.release;
     const asset = pickInstaller(release);
     let primary;
