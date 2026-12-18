@@ -1,6 +1,20 @@
 {
   "repos": [
     {
+      "name": "GreekMyths",
+      "full_name": "MrWengKB/GreekMyths",
+      "description": "古斯塔夫•施瓦布《希腊神话与传说》中英AI译本及德文原文 AI-translated and Germen original Sagen des klassischen Altertums (The Most Beautiful Legends of Classical Antiquity) by Gustav Schwab",
+      "topics": [],
+      "language": null,
+      "updated_at": "2026-12-17T23:58:30Z",
+      "pushed_at": "2026-12-17T23:58:51Z",
+      "stargazers_count": 0,
+      "html_url": "https://github.com/MrWengKB/GreekMyths",
+      "has_pages": false,
+      "default_branch": "main",
+      "release": null
+    },
+    {
       "name": "TIH",
       "full_name": "MrWengKB/TIH",
       "description": "Today in history 历史上的今天",
@@ -583,7 +597,7 @@
       "topics": [],
       "language": "JavaScript",
       "updated_at": "2026-11-16T10:30:09Z",
-      "pushed_at": "2026-12-17T16:37:22Z",
+      "pushed_at": "2026-12-17T21:15:01Z",
       "stargazers_count": 0,
       "html_url": "https://github.com/MrWengKB/mrwengkb.github.io",
       "has_pages": true,
