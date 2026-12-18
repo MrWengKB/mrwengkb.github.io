@@ -3,16 +3,18 @@
     {
       "name": "HanziMochi",
       "full_name": "MrWengKB/HanziMochi",
-      "description": "字圆圆小伙伴们的冒险",
-      "topics": [],
-      "language": null,
-      "updated_at": "2026-12-18T13:24:50Z",
-      "pushed_at": "2026-12-18T13:37:13Z",
+      "description": "字圆圆小伙伴们的冒险 (Chinese) Recruit mochis to pass the level!",
+      "topics": [
+        "chinese",
+        "game"
+      ],
+      "language": "JavaScript",
+      "updated_at": "2026-12-18T15:18:56Z",
+      "pushed_at": "2026-12-18T18:08:20Z",
       "stargazers_count": 0,
       "html_url": "https://github.com/MrWengKB/HanziMochi",
-      "has_pages": false,
-      "default_branch": "main",
-      "release": null
+      "has_pages": true,
+      "default_branch": "main"
     },
     {
       "name": "SuDongpo",
@@ -129,7 +131,7 @@
       ],
       "language": "HTML",
       "updated_at": "2026-12-18T05:39:08Z",
-      "pushed_at": "2026-12-18T12:03:01Z",
+      "pushed_at": "2026-12-18T16:52:53Z",
       "stargazers_count": 0,
       "html_url": "https://github.com/MrWengKB/GreekMyths",
       "has_pages": true,
@@ -618,7 +620,7 @@
       "topics": [],
       "language": "JavaScript",
       "updated_at": "2026-11-16T10:30:09Z",
-      "pushed_at": "2026-12-18T06:37:55Z",
+      "pushed_at": "2026-12-18T13:54:50Z",
       "stargazers_count": 0,
       "html_url": "https://github.com/MrWengKB/mrwengkb.github.io",
       "has_pages": true,
