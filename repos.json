@@ -1,6 +1,37 @@
 {
   "repos": [
     {
+      "name": "HanziMochi",
+      "full_name": "MrWengKB/HanziMochi",
+      "description": "字圆圆小伙伴们的冒险",
+      "topics": [],
+      "language": null,
+      "updated_at": "2026-12-18T13:24:50Z",
+      "pushed_at": "2026-12-18T13:37:13Z",
+      "stargazers_count": 0,
+      "html_url": "https://github.com/MrWengKB/HanziMochi",
+      "has_pages": false,
+      "default_branch": "main",
+      "release": null
+    },
+    {
+      "name": "SuDongpo",
+      "full_name": "MrWengKB/SuDongpo",
+      "description": "蘇軾（蘇東坡，1037–1101）作品全集與年表網站。",
+      "topics": [
+        "chinese",
+        "history",
+        "literature"
+      ],
+      "language": "Python",
+      "updated_at": "2026-12-18T06:52:15Z",
+      "pushed_at": "2026-12-14T07:44:21Z",
+      "stargazers_count": 0,
+      "html_url": "https://github.com/MrWengKB/SuDongpo",
+      "has_pages": true,
+      "default_branch": "main"
+    },
+    {
       "name": "ThreeKingdoms",
       "full_name": "MrWengKB/ThreeKingdoms",
       "description": "把陳壽《三國志》正文逐句標注公元年份，按年重排成網站；每年附《資治通鑑》同年原文，裴松之注以彈窗顯示。",
@@ -98,26 +129,9 @@
       ],
       "language": "HTML",
       "updated_at": "2026-12-18T05:39:08Z",
-      "pushed_at": "2026-12-18T05:33:53Z",
+      "pushed_at": "2026-12-18T12:03:01Z",
       "stargazers_count": 0,
       "html_url": "https://github.com/MrWengKB/GreekMyths",
-      "has_pages": true,
-      "default_branch": "main"
-    },
-    {
-      "name": "SuDongpo",
-      "full_name": "MrWengKB/SuDongpo",
-      "description": "蘇軾（蘇東坡，1037–1101）作品全集與年表網站。",
-      "topics": [
-        "chinese",
-        "history",
-        "literature"
-      ],
-      "language": "Python",
-      "updated_at": "2026-12-14T15:22:32Z",
-      "pushed_at": "2026-12-14T07:44:21Z",
-      "stargazers_count": 0,
-      "html_url": "https://github.com/MrWengKB/SuDongpo",
       "has_pages": true,
       "default_branch": "main"
     },
@@ -604,7 +618,7 @@
       "topics": [],
       "language": "JavaScript",
       "updated_at": "2026-11-16T10:30:09Z",
-      "pushed_at": "2026-12-18T00:43:57Z",
+      "pushed_at": "2026-12-18T06:37:55Z",
       "stargazers_count": 0,
       "html_url": "https://github.com/MrWengKB/mrwengkb.github.io",
       "has_pages": true,
