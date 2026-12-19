@@ -321,59 +321,6 @@
       "default_branch": "main"
     },
     {
-      "name": "SmartTVControl",
-      "full_name": "MrWengKB/SmartTVControl",
-      "description": "An easy-to-use app that acts as a remote control for smart TVs. Support for different TV OSes will be added subsequenly.",
-      "topics": [
-        "english",
-        "tool"
-      ],
-      "language": "Kotlin",
-      "updated_at": "2026-11-24T06:16:09Z",
-      "pushed_at": "2026-11-24T06:47:10Z",
-      "stargazers_count": 0,
-      "html_url": "https://github.com/MrWengKB/SmartTVControl",
-      "has_pages": false,
-      "default_branch": "main",
-      "release": {
-        "tag": "v0.2.4",
-        "url": "https://github.com/MrWengKB/SmartTVControl/releases/tag/v0.2.4",
-        "assets": [
-          {
-            "name": "SmartTVControl-v0.2.4.apk",
-            "url": "https://github.com/MrWengKB/SmartTVControl/releases/download/v0.2.4/SmartTVControl-v0.2.4.apk"
-          }
-        ]
-      }
-    },
-    {
-      "name": "webOSControl",
-      "full_name": "MrWengKB/webOSControl",
-      "description": "A remote control app for webOS TV.",
-      "topics": [
-        "android",
-        "english",
-        "tool"
-      ],
-      "language": "Kotlin",
-      "updated_at": "2026-11-23T10:16:56Z",
-      "pushed_at": "2026-11-24T06:59:35Z",
-      "stargazers_count": 0,
-      "html_url": "https://github.com/MrWengKB/webOSControl",
-      "has_pages": false,
-      "default_branch": "main",
-      "release": {
-        "tag": "v0.1.10",
-        "url": "https://github.com/MrWengKB/webOSControl/releases/tag/v0.1.10",
-        "assets": [
-          {
-            "name": "webOSControl-v0.1.10.apk",
-            "url": "https://github.com/MrWengKB/webOSControl/releases/download/v0.1.10/webOSControl-v0.1.10.apk"
-          }
-        ]
-      }
-    },
-    {
       "name": "ClassManager",
       "full_name": "MrWengKB/ClassManager",
       "description": "A classroom management tool built and enhanced upon SeatManager and ClassHero. 课堂管家：建立于“排排坐”和“课堂英雄”基础上并拓展功能的课堂管理工具。",
@@ -430,22 +377,6 @@
       "pushed_at": "2026-11-28T06:31:16Z",
       "stargazers_count": 0,
       "html_url": "https://github.com/MrWengKB/SeatManager",
-      "has_pages": true,
-      "default_branch": "main"
-    },
-    {
-      "name": "StoryBox",
-      "full_name": "MrWengKB/StoryBox",
-      "description": "故事盒子：从Google Drive打开绘本或故事书的PDF，实现全屏阅读、翻页动画等。 (Chinese) Open PDF story books from Google Drive and read it like a pro.",
-      "topics": [
-        "chinese",
-        "tool"
-      ],
-      "language": "JavaScript",
-      "updated_at": "2026-11-22T08:16:30Z",
-      "pushed_at": "2026-11-28T06:31:18Z",
-      "stargazers_count": 0,
-      "html_url": "https://github.com/MrWengKB/StoryBox",
       "has_pages": true,
       "default_branch": "main"
     },
@@ -639,7 +570,7 @@
       "topics": [],
       "language": "JavaScript",
       "updated_at": "2026-11-16T10:30:09Z",
-      "pushed_at": "2026-12-19T15:42:29Z",
+      "pushed_at": "2026-12-19T16:03:45Z",
       "stargazers_count": 0,
       "html_url": "https://github.com/MrWengKB/mrwengkb.github.io",
       "has_pages": true,
